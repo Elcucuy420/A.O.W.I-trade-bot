@@ -1,0 +1,1 @@
+{ "thresholds": {"rsi":30, "atr":14}, "weights": {"bb":0.4, "macd":0.6} }
